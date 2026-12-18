@@ -1,0 +1,35 @@
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/600.css';
+@import '@fontsource/barlow-condensed/600.css';
+@import '@fontsource/barlow-condensed/700.css';
+@import '@fontsource/barlow-condensed/800.css';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; --safe-b: env(safe-area-inset-bottom, 0px); --safe-t: env(safe-area-inset-top, 0px); }
+html, body { background: #07021a; color: #ece8ff; -webkit-tap-highlight-color: transparent; }
+body { min-height: 100dvh; overscroll-behavior: none; }
+
+/* The auction set: deep purple LED backdrop, spotlights and a gold-trimmed stage floor */
+.stage-bg {
+  background:
+    radial-gradient(1200px 520px at 50% -8%, rgba(168, 85, 247, .45), transparent 60%),
+    radial-gradient(700px 400px at 12% 18%, rgba(192, 38, 211, .22), transparent 60%),
+    radial-gradient(700px 400px at 88% 18%, rgba(99, 102, 241, .25), transparent 60%),
+    radial-gradient(900px 300px at 50% 110%, rgba(248, 207, 85, .14), transparent 70%),
+    linear-gradient(180deg, #1a0848 0%, #10042f 45%, #07021a 100%);
+}
+.led-wall { background-image: radial-gradient(rgba(255,255,255,.07) 1px, transparent 1.2px); background-size: 7px 7px; }
+.led-lines { background-image: repeating-linear-gradient(0deg, rgba(255,255,255,.035) 0 1px, transparent 1px 3px); }
+.gold-text { background: linear-gradient(180deg, #fff3c4 0%, #f8cf55 45%, #b98a12 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.gold-border { border-image: linear-gradient(90deg, #b98a12, #ffe08a, #b98a12) 1; }
+.glass { background: linear-gradient(180deg, rgba(44, 17, 128, .55), rgba(22, 7, 67, .7)); backdrop-filter: blur(10px); border: 1px solid rgba(139, 92, 246, .35); }
+.panel { background: linear-gradient(180deg, rgba(31, 11, 92, .72), rgba(16, 4, 47, .82)); border: 1px solid rgba(139, 92, 246, .28); border-radius: 14px; }
+.screen-frame { position: relative; border-radius: 22px; padding: 3px; background: linear-gradient(135deg, #ffe08a, #b98a12 30%, #8b5cf6 60%, #ffe08a); box-shadow: 0 0 60px rgba(139,92,246,.45), 0 0 120px rgba(248,207,85,.12); }
+.screen-inner { border-radius: 19px; background: radial-gradient(600px 300px at 50% 0%, rgba(139,92,246,.35), transparent 70%), linear-gradient(180deg, #1c0a52, #0d0330); overflow: hidden; }
+.spotlight { position: absolute; top: -40%; width: 40%; height: 180%; background: linear-gradient(180deg, rgba(255,255,255,.10), transparent 70%); filter: blur(18px); transform-origin: top center; }
+.scrollbar-thin::-webkit-scrollbar { width: 6px; height: 6px; } .scrollbar-thin::-webkit-scrollbar-thumb { background: rgba(139,92,246,.45); border-radius: 6px; }
+.num { font-variant-numeric: tabular-nums; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid #f8cf55; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }

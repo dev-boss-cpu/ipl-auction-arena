@@ -1,0 +1,1978 @@
+{
+ "season": 2026,
+ "date": "2025-12-16",
+ "venue": "Etihad Arena, Abu Dhabi",
+ "totals": {
+  "playersSold": 77,
+  "overseasSold": 29,
+  "totalSpentLakh": 21545,
+  "pursesAvailableLakh": 23755
+ },
+ "teams": {
+  "CSK": {
+   "purseLakh": 4340,
+   "slots": 9,
+   "overseasSlots": 4,
+   "retained": [
+    "anshul-kamboj",
+    "gurjapneet-singh",
+    "jamie-overton",
+    "ms-dhoni",
+    "mukesh-choudhary",
+    "nathan-ellis",
+    "noor-ahmad",
+    "ramakrishna-ghosh",
+    "sanju-samson",
+    "ruturaj-gaikwad",
+    "shivam-dube",
+    "shreyas-gopal",
+    "khaleel-ahmed",
+    "ayush-mhatre",
+    "dewald-brevis",
+    "urvil-patel"
+   ]
+  },
+  "DC": {
+   "purseLakh": 2180,
+   "slots": 8,
+   "overseasSlots": 5,
+   "retained": [
+    "abishek-porel",
+    "ajay-mandal",
+    "ashutosh-sharma",
+    "axar-patel",
+    "dushmantha-chameera",
+    "karun-nair",
+    "kl-rahul",
+    "kuldeep-yadav",
+    "madhav-tiwari",
+    "mitchell-starc",
+    "mukesh-kumar",
+    "nitish-rana",
+    "sameer-rizvi",
+    "t-natarajan",
+    "tripurana-vijay",
+    "tristan-stubbs",
+    "vipraj-nigam"
+   ]
+  },
+  "GT": {
+   "purseLakh": 1290,
+   "slots": 5,
+   "overseasSlots": 4,
+   "retained": [
+    "anuj-rawat",
+    "glenn-phillips",
+    "gurnoor-brar",
+    "ishant-sharma",
+    "jayant-yadav",
+    "jos-buttler",
+    "kagiso-rabada",
+    "kumar-kushagra",
+    "manav-suthar",
+    "mohammed-siraj",
+    "arshad-khan",
+    "nishant-sindhu",
+    "prasidh-krishna",
+    "sai-kishore",
+    "rahul-tewatia",
+    "rashid-khan",
+    "sai-sudharsan",
+    "shahrukh-khan",
+    "shubman-gill",
+    "washington-sundar"
+   ]
+  },
+  "KKR": {
+   "purseLakh": 6430,
+   "slots": 13,
+   "overseasSlots": 6,
+   "retained": [
+    "ajinkya-rahane",
+    "angkrish-raghuvanshi",
+    "anukul-roy",
+    "harshit-rana",
+    "manish-pandey",
+    "ramandeep-singh",
+    "rinku-singh",
+    "rovman-powell",
+    "sunil-narine",
+    "umran-malik",
+    "vaibhav-arora",
+    "varun-chakravarthy"
+   ]
+  },
+  "LSG": {
+   "purseLakh": 2295,
+   "slots": 6,
+   "overseasSlots": 4,
+   "retained": [
+    "abdul-samad",
+    "aiden-markram",
+    "akash-singh",
+    "arjun-tendulkar",
+    "arshin-kulkarni",
+    "avesh-khan",
+    "ayush-badoni",
+    "digvesh-rathi",
+    "himmat-singh",
+    "manimaran-siddharth",
+    "matthew-breetzke",
+    "mayank-yadav",
+    "mohammed-shami",
+    "mitchell-marsh",
+    "mohsin-khan",
+    "nicholas-pooran",
+    "prince-yadav",
+    "rishabh-pant",
+    "shahbaz-ahmed"
+   ]
+  },
+  "MI": {
+   "purseLakh": 275,
+   "slots": 5,
+   "overseasSlots": 1,
+   "retained": [
+    "allah-ghazanfar",
+    "ashwani-kumar",
+    "corbin-bosch",
+    "deepak-chahar",
+    "hardik-pandya",
+    "jasprit-bumrah",
+    "mayank-markande",
+    "mitchell-santner",
+    "naman-dhir",
+    "raghu-sharma",
+    "raj-angad-bawa",
+    "robin-minz",
+    "rohit-sharma",
+    "ryan-rickelton",
+    "shardul-thakur",
+    "sherfane-rutherford",
+    "suryakumar-yadav",
+    "tilak-varma",
+    "trent-boult",
+    "will-jacks"
+   ]
+  },
+  "PBKS": {
+   "purseLakh": 1150,
+   "slots": 4,
+   "overseasSlots": 2,
+   "retained": [
+    "arshdeep-singh",
+    "azmatullah-omarzai",
+    "harnoor-pannu",
+    "harpreet-brar",
+    "lockie-ferguson",
+    "marco-jansen",
+    "marcus-stoinis",
+    "mitch-owen",
+    "musheer-khan",
+    "nehal-wadhera",
+    "prabhsimran-singh",
+    "priyansh-arya",
+    "pyla-avinash",
+    "shashank-singh",
+    "shreyas-iyer",
+    "suryansh-shedge",
+    "vishnu-vinod",
+    "vijaykumar-vyshak",
+    "xavier-bartlett",
+    "yash-thakur",
+    "yuzvendra-chahal"
+   ]
+  },
+  "RR": {
+   "purseLakh": 1605,
+   "slots": 9,
+   "overseasSlots": 1,
+   "retained": [
+    "dhruv-jurel",
+    "donovan-ferreira",
+    "jofra-archer",
+    "kwena-maphaka",
+    "lhuan-dre-pretorius",
+    "nandre-burger",
+    "ravindra-jadeja",
+    "riyan-parag",
+    "sam-curran",
+    "sandeep-sharma",
+    "shimron-hetmyer",
+    "shubham-dubey",
+    "tushar-deshpande",
+    "vaibhav-suryavanshi",
+    "yashasvi-jaiswal",
+    "yudhvir-singh-charak"
+   ]
+  },
+  "RCB": {
+   "purseLakh": 1640,
+   "slots": 8,
+   "overseasSlots": 2,
+   "retained": [
+    "abhinandan-singh",
+    "bhuvneshwar-kumar",
+    "devdutt-padikkal",
+    "jacob-bethell",
+    "jitesh-sharma",
+    "josh-hazlewood",
+    "krunal-pandya",
+    "nuwan-thushara",
+    "phil-salt",
+    "rajat-patidar",
+    "rasikh-salam",
+    "romario-shepherd",
+    "suyash-sharma",
+    "swapnil-singh",
+    "tim-david",
+    "virat-kohli",
+    "yash-dayal"
+   ]
+  },
+  "SRH": {
+   "purseLakh": 2550,
+   "slots": 10,
+   "overseasSlots": 2,
+   "retained": [
+    "abhishek-sharma",
+    "aniket-verma",
+    "brydon-carse",
+    "eshan-malinga",
+    "harsh-dubey",
+    "harshal-patel",
+    "heinrich-klaasen",
+    "ishan-kishan",
+    "jaydev-unadkat",
+    "kamindu-mendis",
+    "nitish-kumar-reddy",
+    "pat-cummins",
+    "smaran-ravichandran",
+    "travis-head",
+    "zeeshan-ansari"
+   ]
+  }
+ },
+ "catalogue": [
+  {
+   "playerId": "david-miller",
+   "set": "Set 1",
+   "order": 1,
+   "basePriceLakh": 200,
+   "accelerated": false
+  },
+  {
+   "playerId": "cameron-green",
+   "set": "Set 1",
+   "order": 2,
+   "basePriceLakh": 200,
+   "accelerated": false
+  },
+  {
+   "playerId": "wanindu-hasaranga",
+   "set": "Set 2",
+   "order": 3,
+   "basePriceLakh": 200,
+   "accelerated": false
+  },
+  {
+   "playerId": "venkatesh-iyer",
+   "set": "Set 2",
+   "order": 4,
+   "basePriceLakh": 200,
+   "accelerated": false
+  },
+  {
+   "playerId": "quinton-de-kock",
+   "set": "Set 3",
+   "order": 5,
+   "basePriceLakh": 100,
+   "accelerated": false
+  },
+  {
+   "playerId": "ben-duckett",
+   "set": "Set 3",
+   "order": 6,
+   "basePriceLakh": 200,
+   "accelerated": false
+  },
+  {
+   "playerId": "finn-allen",
+   "set": "Set 3",
+   "order": 7,
+   "basePriceLakh": 200,
+   "accelerated": false
+  },
+  {
+   "playerId": "jacob-duffy",
+   "set": "Set 4",
+   "order": 8,
+   "basePriceLakh": 200,
+   "accelerated": false
+  },
+  {
+   "playerId": "matheesha-pathirana",
+   "set": "Set 4",
+   "order": 9,
+   "basePriceLakh": 200,
+   "accelerated": false
+  },
+  {
+   "playerId": "anrich-nortje",
+   "set": "Set 4",
+   "order": 10,
+   "basePriceLakh": 200,
+   "accelerated": false
+  },
+  {
+   "playerId": "ravi-bishnoi",
+   "set": "Set 5",
+   "order": 11,
+   "basePriceLakh": 200,
+   "accelerated": false
+  },
+  {
+   "playerId": "akeal-hosein",
+   "set": "Set 5",
+   "order": 12,
+   "basePriceLakh": 200,
+   "accelerated": false
+  },
+  {
+   "playerId": "auqib-nabi",
+   "set": "Set 7",
+   "order": 13,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "prashant-veer",
+   "set": "Set 7",
+   "order": 14,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "shivang-kumar",
+   "set": "Set 7",
+   "order": 15,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "kartik-sharma",
+   "set": "Set 8",
+   "order": 16,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "mukul-choudhary",
+   "set": "Set 8",
+   "order": 17,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "tejasvi-singh",
+   "set": "Set 8",
+   "order": 18,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "ashok-sharma",
+   "set": "Set 9",
+   "order": 19,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "kartik-tyagi",
+   "set": "Set 9",
+   "order": 20,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "naman-tiwari",
+   "set": "Set 9",
+   "order": 21,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "sushant-mishra",
+   "set": "Set 9",
+   "order": 22,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "yash-raj-punja",
+   "set": "Set 10",
+   "order": 23,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "prashant-solanki",
+   "set": "Set 10",
+   "order": 24,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "vignesh-puthur",
+   "set": "Set 10",
+   "order": 25,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "pathum-nissanka",
+   "set": "Accelerated 1",
+   "order": 26,
+   "basePriceLakh": 75,
+   "accelerated": true
+  },
+  {
+   "playerId": "rahul-tripathi",
+   "set": "Accelerated 1",
+   "order": 27,
+   "basePriceLakh": 75,
+   "accelerated": true
+  },
+  {
+   "playerId": "jason-holder",
+   "set": "Accelerated 1",
+   "order": 28,
+   "basePriceLakh": 200,
+   "accelerated": true
+  },
+  {
+   "playerId": "matthew-short",
+   "set": "Accelerated 1",
+   "order": 29,
+   "basePriceLakh": 150,
+   "accelerated": true
+  },
+  {
+   "playerId": "tim-seifert",
+   "set": "Accelerated 1",
+   "order": 30,
+   "basePriceLakh": 150,
+   "accelerated": true
+  },
+  {
+   "playerId": "mustafizur-rahman",
+   "set": "Accelerated 1",
+   "order": 31,
+   "basePriceLakh": 200,
+   "accelerated": true
+  },
+  {
+   "playerId": "danish-malewar",
+   "set": "Accelerated 1",
+   "order": 32,
+   "basePriceLakh": 30,
+   "accelerated": true
+  },
+  {
+   "playerId": "akshat-raghuwanshi",
+   "set": "Accelerated 1",
+   "order": 33,
+   "basePriceLakh": 30,
+   "accelerated": true
+  },
+  {
+   "playerId": "satvik-deswal",
+   "set": "Accelerated 1",
+   "order": 34,
+   "basePriceLakh": 30,
+   "accelerated": true
+  },
+  {
+   "playerId": "aman-khan",
+   "set": "Accelerated 1",
+   "order": 35,
+   "basePriceLakh": 30,
+   "accelerated": true
+  },
+  {
+   "playerId": "mangesh-yadav",
+   "set": "Accelerated 1",
+   "order": 36,
+   "basePriceLakh": 30,
+   "accelerated": true
+  },
+  {
+   "playerId": "salil-arora",
+   "set": "Accelerated 1",
+   "order": 37,
+   "basePriceLakh": 30,
+   "accelerated": true
+  },
+  {
+   "playerId": "ravi-singh",
+   "set": "Accelerated 1",
+   "order": 38,
+   "basePriceLakh": 30,
+   "accelerated": true
+  },
+  {
+   "playerId": "sakib-hussain",
+   "set": "Accelerated 1",
+   "order": 39,
+   "basePriceLakh": 30,
+   "accelerated": true
+  },
+  {
+   "playerId": "mohammad-izhar",
+   "set": "Accelerated 1",
+   "order": 40,
+   "basePriceLakh": 30,
+   "accelerated": true
+  },
+  {
+   "playerId": "onkar-tarmale",
+   "set": "Accelerated 1",
+   "order": 41,
+   "basePriceLakh": 30,
+   "accelerated": true
+  },
+  {
+   "playerId": "cooper-connolly",
+   "set": "Accelerated 1",
+   "order": 42,
+   "basePriceLakh": 200,
+   "accelerated": true
+  },
+  {
+   "playerId": "amit-kumar",
+   "set": "Accelerated 1",
+   "order": 43,
+   "basePriceLakh": 30,
+   "accelerated": true
+  },
+  {
+   "playerId": "atharva-ankolekar",
+   "set": "Accelerated 1",
+   "order": 44,
+   "basePriceLakh": 30,
+   "accelerated": true
+  },
+  {
+   "playerId": "praful-hinge",
+   "set": "Accelerated 1",
+   "order": 45,
+   "basePriceLakh": 30,
+   "accelerated": true
+  },
+  {
+   "playerId": "krains-fuletra",
+   "set": "Accelerated 1",
+   "order": 46,
+   "basePriceLakh": 30,
+   "accelerated": true
+  },
+  {
+   "playerId": "sarthak-ranjan",
+   "set": "Accelerated 1",
+   "order": 47,
+   "basePriceLakh": 30,
+   "accelerated": true
+  },
+  {
+   "playerId": "daksh-kamra",
+   "set": "Accelerated 1",
+   "order": 48,
+   "basePriceLakh": 30,
+   "accelerated": true
+  },
+  {
+   "playerId": "sarfaraz-khan",
+   "set": "Accelerated 2",
+   "order": 49,
+   "basePriceLakh": 75,
+   "accelerated": true
+  },
+  {
+   "playerId": "liam-livingstone",
+   "set": "Accelerated 2",
+   "order": 50,
+   "basePriceLakh": 200,
+   "accelerated": true
+  },
+  {
+   "playerId": "rachin-ravindra",
+   "set": "Accelerated 2",
+   "order": 51,
+   "basePriceLakh": 200,
+   "accelerated": true
+  },
+  {
+   "playerId": "akash-deep",
+   "set": "Accelerated 2",
+   "order": 52,
+   "basePriceLakh": 100,
+   "accelerated": true
+  },
+  {
+   "playerId": "matt-henry",
+   "set": "Accelerated 2",
+   "order": 53,
+   "basePriceLakh": 200,
+   "accelerated": true
+  },
+  {
+   "playerId": "shivam-mavi",
+   "set": "Accelerated 2",
+   "order": 54,
+   "basePriceLakh": 75,
+   "accelerated": true
+  },
+  {
+   "playerId": "rahul-chahar",
+   "set": "Accelerated 2",
+   "order": 55,
+   "basePriceLakh": 100,
+   "accelerated": true
+  },
+  {
+   "playerId": "ben-dwarshuis",
+   "set": "Accelerated 2",
+   "order": 56,
+   "basePriceLakh": 100,
+   "accelerated": true
+  },
+  {
+   "playerId": "jordan-cox",
+   "set": "Accelerated 2",
+   "order": 57,
+   "basePriceLakh": 75,
+   "accelerated": true
+  },
+  {
+   "playerId": "josh-inglis",
+   "set": "Accelerated 2",
+   "order": 58,
+   "basePriceLakh": 200,
+   "accelerated": true
+  },
+  {
+   "playerId": "lungi-ngidi",
+   "set": "Accelerated 2",
+   "order": 59,
+   "basePriceLakh": 200,
+   "accelerated": true
+  },
+  {
+   "playerId": "aman-rao",
+   "set": "Accelerated 2",
+   "order": 60,
+   "basePriceLakh": 30,
+   "accelerated": true
+  },
+  {
+   "playerId": "mayank-rawat",
+   "set": "Accelerated 2",
+   "order": 61,
+   "basePriceLakh": 30,
+   "accelerated": true
+  },
+  {
+   "playerId": "praveen-dubey",
+   "set": "Accelerated 2",
+   "order": 62,
+   "basePriceLakh": 30,
+   "accelerated": true
+  },
+  {
+   "playerId": "sahil-parakh",
+   "set": "Accelerated 2",
+   "order": 63,
+   "basePriceLakh": 30,
+   "accelerated": true
+  },
+  {
+   "playerId": "vishal-nishad",
+   "set": "Accelerated 2",
+   "order": 64,
+   "basePriceLakh": 30,
+   "accelerated": true
+  },
+  {
+   "playerId": "brijesh-sharma",
+   "set": "Accelerated 2",
+   "order": 65,
+   "basePriceLakh": 30,
+   "accelerated": true
+  },
+  {
+   "playerId": "jack-edwards",
+   "set": "Accelerated 2",
+   "order": 66,
+   "basePriceLakh": 50,
+   "accelerated": true
+  },
+  {
+   "playerId": "prithvi-shaw",
+   "set": "Final round",
+   "order": 67,
+   "basePriceLakh": 75,
+   "accelerated": true
+  },
+  {
+   "playerId": "zak-foulkes",
+   "set": "Final round",
+   "order": 68,
+   "basePriceLakh": 75,
+   "accelerated": true
+  },
+  {
+   "playerId": "tom-banton",
+   "set": "Final round",
+   "order": 69,
+   "basePriceLakh": 200,
+   "accelerated": true
+  },
+  {
+   "playerId": "adam-milne",
+   "set": "Final round",
+   "order": 70,
+   "basePriceLakh": 200,
+   "accelerated": true
+  },
+  {
+   "playerId": "kuldeep-sen",
+   "set": "Final round",
+   "order": 71,
+   "basePriceLakh": 75,
+   "accelerated": true
+  },
+  {
+   "playerId": "vicky-ostwal",
+   "set": "Final round",
+   "order": 72,
+   "basePriceLakh": 30,
+   "accelerated": true
+  },
+  {
+   "playerId": "prithvi-raj-yarra",
+   "set": "Final round",
+   "order": 73,
+   "basePriceLakh": 30,
+   "accelerated": true
+  },
+  {
+   "playerId": "luke-wood",
+   "set": "Final round",
+   "order": 74,
+   "basePriceLakh": 75,
+   "accelerated": true
+  },
+  {
+   "playerId": "vihaan-malhotra",
+   "set": "Final round",
+   "order": 75,
+   "basePriceLakh": 30,
+   "accelerated": true
+  },
+  {
+   "playerId": "kanishk-chouhan",
+   "set": "Final round",
+   "order": 76,
+   "basePriceLakh": 30,
+   "accelerated": true
+  },
+  {
+   "playerId": "kyle-jamieson",
+   "set": "Final round",
+   "order": 77,
+   "basePriceLakh": 200,
+   "accelerated": true
+  },
+  {
+   "playerId": "jake-fraser-mcgurk",
+   "set": "Unsold (order not published)",
+   "order": 100,
+   "basePriceLakh": 200,
+   "accelerated": false
+  },
+  {
+   "playerId": "devon-conway",
+   "set": "Unsold (order not published)",
+   "order": 101,
+   "basePriceLakh": 200,
+   "accelerated": false
+  },
+  {
+   "playerId": "atharva-taide",
+   "set": "Unsold (order not published)",
+   "order": 102,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "anmolpreet-singh",
+   "set": "Unsold (order not published)",
+   "order": 103,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "abhinav-tejrana",
+   "set": "Unsold (order not published)",
+   "order": 104,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "abhinav-manohar",
+   "set": "Unsold (order not published)",
+   "order": 105,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "yash-dhull",
+   "set": "Unsold (order not published)",
+   "order": 106,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "arya-desai",
+   "set": "Unsold (order not published)",
+   "order": 107,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "sediqullah-atal",
+   "set": "Unsold (order not published)",
+   "order": 108,
+   "basePriceLakh": 75,
+   "accelerated": false
+  },
+  {
+   "playerId": "salman-nizar",
+   "set": "Unsold (order not published)",
+   "order": 109,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "dheeraj-kumar",
+   "set": "Unsold (order not published)",
+   "order": 110,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "chintal-gandhi",
+   "set": "Unsold (order not published)",
+   "order": 111,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "daniel-lategan",
+   "set": "Unsold (order not published)",
+   "order": 112,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "manan-vohra",
+   "set": "Unsold (order not published)",
+   "order": 113,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "swastik-chikara",
+   "set": "Unsold (order not published)",
+   "order": 114,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "gerald-coetzee",
+   "set": "Unsold (order not published)",
+   "order": 115,
+   "basePriceLakh": 200,
+   "accelerated": false
+  },
+  {
+   "playerId": "spencer-johnson",
+   "set": "Unsold (order not published)",
+   "order": 116,
+   "basePriceLakh": 150,
+   "accelerated": false
+  },
+  {
+   "playerId": "fazalhaq-farooqi",
+   "set": "Unsold (order not published)",
+   "order": 117,
+   "basePriceLakh": 100,
+   "accelerated": false
+  },
+  {
+   "playerId": "maheesh-theekshana",
+   "set": "Unsold (order not published)",
+   "order": 118,
+   "basePriceLakh": 200,
+   "accelerated": false
+  },
+  {
+   "playerId": "mujeeb-ur-rahman",
+   "set": "Unsold (order not published)",
+   "order": 119,
+   "basePriceLakh": 200,
+   "accelerated": false
+  },
+  {
+   "playerId": "raj-limbani",
+   "set": "Unsold (order not published)",
+   "order": 120,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "simarjeet-singh",
+   "set": "Unsold (order not published)",
+   "order": 121,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "akash-madhwal",
+   "set": "Unsold (order not published)",
+   "order": 122,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "wahidullah-zadran",
+   "set": "Unsold (order not published)",
+   "order": 123,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "shivam-shukla",
+   "set": "Unsold (order not published)",
+   "order": 124,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "karn-sharma",
+   "set": "Unsold (order not published)",
+   "order": 125,
+   "basePriceLakh": 50,
+   "accelerated": false
+  },
+  {
+   "playerId": "kartikeya-singh",
+   "set": "Unsold (order not published)",
+   "order": 126,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "chetan-sakariya",
+   "set": "Unsold (order not published)",
+   "order": 127,
+   "basePriceLakh": 75,
+   "accelerated": false
+  },
+  {
+   "playerId": "waqar-salamkheil",
+   "set": "Unsold (order not published)",
+   "order": 128,
+   "basePriceLakh": 100,
+   "accelerated": false
+  },
+  {
+   "playerId": "km-asif",
+   "set": "Unsold (order not published)",
+   "order": 129,
+   "basePriceLakh": 40,
+   "accelerated": false
+  },
+  {
+   "playerId": "murugan-ashwin",
+   "set": "Unsold (order not published)",
+   "order": 130,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "tejas-baroka",
+   "set": "Unsold (order not published)",
+   "order": 131,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "kc-cariappa",
+   "set": "Unsold (order not published)",
+   "order": 132,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "mohit-rathee",
+   "set": "Unsold (order not published)",
+   "order": 133,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "taskin-ahmed",
+   "set": "Unsold (order not published)",
+   "order": 134,
+   "basePriceLakh": 75,
+   "accelerated": false
+  },
+  {
+   "playerId": "richard-gleeson",
+   "set": "Unsold (order not published)",
+   "order": 135,
+   "basePriceLakh": 75,
+   "accelerated": false
+  },
+  {
+   "playerId": "alzarri-joseph",
+   "set": "Unsold (order not published)",
+   "order": 136,
+   "basePriceLakh": 200,
+   "accelerated": false
+  },
+  {
+   "playerId": "riley-meredith",
+   "set": "Unsold (order not published)",
+   "order": 137,
+   "basePriceLakh": 150,
+   "accelerated": false
+  },
+  {
+   "playerId": "jhye-richardson",
+   "set": "Unsold (order not published)",
+   "order": 138,
+   "basePriceLakh": 150,
+   "accelerated": false
+  },
+  {
+   "playerId": "irfan-umair",
+   "set": "Unsold (order not published)",
+   "order": 139,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "mayank-dagar",
+   "set": "Unsold (order not published)",
+   "order": 140,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "jikku-bright",
+   "set": "Unsold (order not published)",
+   "order": 141,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "izaz-sawariya",
+   "set": "Unsold (order not published)",
+   "order": 142,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "money-grewal",
+   "set": "Unsold (order not published)",
+   "order": 143,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "rs-ambrish",
+   "set": "Unsold (order not published)",
+   "order": 144,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "gus-atkinson",
+   "set": "Unsold (order not published)",
+   "order": 145,
+   "basePriceLakh": 200,
+   "accelerated": false
+  },
+  {
+   "playerId": "wiaan-mulder",
+   "set": "Unsold (order not published)",
+   "order": 146,
+   "basePriceLakh": 100,
+   "accelerated": false
+  },
+  {
+   "playerId": "deepak-hooda",
+   "set": "Unsold (order not published)",
+   "order": 147,
+   "basePriceLakh": 75,
+   "accelerated": false
+  },
+  {
+   "playerId": "vijay-shankar",
+   "set": "Unsold (order not published)",
+   "order": 148,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "rajvardhan-hangargekar",
+   "set": "Unsold (order not published)",
+   "order": 149,
+   "basePriceLakh": 40,
+   "accelerated": false
+  },
+  {
+   "playerId": "mahipal-lomror",
+   "set": "Unsold (order not published)",
+   "order": 150,
+   "basePriceLakh": 50,
+   "accelerated": false
+  },
+  {
+   "playerId": "eden-tom",
+   "set": "Unsold (order not published)",
+   "order": 151,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "tanush-kotian",
+   "set": "Unsold (order not published)",
+   "order": 152,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "kamlesh-nagarkoti",
+   "set": "Unsold (order not published)",
+   "order": 153,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "sanvir-singh",
+   "set": "Unsold (order not published)",
+   "order": 154,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "sean-abbott",
+   "set": "Unsold (order not published)",
+   "order": 155,
+   "basePriceLakh": 200,
+   "accelerated": false
+  },
+  {
+   "playerId": "michael-bracewell",
+   "set": "Unsold (order not published)",
+   "order": 156,
+   "basePriceLakh": 200,
+   "accelerated": false
+  },
+  {
+   "playerId": "daryl-mitchell",
+   "set": "Unsold (order not published)",
+   "order": 157,
+   "basePriceLakh": 200,
+   "accelerated": false
+  },
+  {
+   "playerId": "dasun-shanaka",
+   "set": "Unsold (order not published)",
+   "order": 158,
+   "basePriceLakh": 75,
+   "accelerated": false
+  },
+  {
+   "playerId": "dan-lawrence",
+   "set": "Unsold (order not published)",
+   "order": 159,
+   "basePriceLakh": 200,
+   "accelerated": false
+  },
+  {
+   "playerId": "tanay-thyagarajan",
+   "set": "Unsold (order not published)",
+   "order": 160,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "nathan-smith",
+   "set": "Unsold (order not published)",
+   "order": 161,
+   "basePriceLakh": 75,
+   "accelerated": false
+  },
+  {
+   "playerId": "karan-lal",
+   "set": "Unsold (order not published)",
+   "order": 162,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "utkarsh-singh",
+   "set": "Unsold (order not published)",
+   "order": 163,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "ayush-vartak",
+   "set": "Unsold (order not published)",
+   "order": 164,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "manisankar-murasingh",
+   "set": "Unsold (order not published)",
+   "order": 165,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "macneil-noronha",
+   "set": "Unsold (order not published)",
+   "order": 166,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "siddharth-yadav",
+   "set": "Unsold (order not published)",
+   "order": 167,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "ritik-tada",
+   "set": "Unsold (order not published)",
+   "order": 168,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "chama-milind",
+   "set": "Unsold (order not published)",
+   "order": 169,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "william-sutherland",
+   "set": "Unsold (order not published)",
+   "order": 170,
+   "basePriceLakh": 100,
+   "accelerated": false
+  },
+  {
+   "playerId": "ks-bharat",
+   "set": "Unsold (order not published)",
+   "order": 171,
+   "basePriceLakh": 75,
+   "accelerated": false
+  },
+  {
+   "playerId": "rahmanullah-gurbaz",
+   "set": "Unsold (order not published)",
+   "order": 172,
+   "basePriceLakh": 150,
+   "accelerated": false
+  },
+  {
+   "playerId": "jonny-bairstow",
+   "set": "Unsold (order not published)",
+   "order": 173,
+   "basePriceLakh": 100,
+   "accelerated": false
+  },
+  {
+   "playerId": "jamie-smith",
+   "set": "Unsold (order not published)",
+   "order": 174,
+   "basePriceLakh": 200,
+   "accelerated": false
+  },
+  {
+   "playerId": "ruchit-ahir",
+   "set": "Unsold (order not published)",
+   "order": 175,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "vansh-bedi",
+   "set": "Unsold (order not published)",
+   "order": 176,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "tushar-raheja",
+   "set": "Unsold (order not published)",
+   "order": 177,
+   "basePriceLakh": 30,
+   "accelerated": false
+  },
+  {
+   "playerId": "connor-esterhuizen",
+   "set": "Unsold (order not published)",
+   "order": 178,
+   "basePriceLakh": 30,
+   "accelerated": false
+  }
+ ],
+ "results": [
+  {
+   "playerId": "david-miller",
+   "team": "DC",
+   "priceLakh": 200,
+   "underbidder": null,
+   "basePriceLakh": 200
+  },
+  {
+   "playerId": "cameron-green",
+   "team": "KKR",
+   "priceLakh": 2520,
+   "underbidder": "CSK",
+   "basePriceLakh": 200
+  },
+  {
+   "playerId": "wanindu-hasaranga",
+   "team": "LSG",
+   "priceLakh": 200,
+   "underbidder": null,
+   "basePriceLakh": 200
+  },
+  {
+   "playerId": "venkatesh-iyer",
+   "team": "RCB",
+   "priceLakh": 700,
+   "underbidder": "KKR",
+   "basePriceLakh": 200
+  },
+  {
+   "playerId": "quinton-de-kock",
+   "team": "MI",
+   "priceLakh": 100,
+   "underbidder": null,
+   "basePriceLakh": 100
+  },
+  {
+   "playerId": "ben-duckett",
+   "team": "DC",
+   "priceLakh": 200,
+   "underbidder": null,
+   "basePriceLakh": 200
+  },
+  {
+   "playerId": "finn-allen",
+   "team": "KKR",
+   "priceLakh": 200,
+   "underbidder": null,
+   "basePriceLakh": 200
+  },
+  {
+   "playerId": "jacob-duffy",
+   "team": "RCB",
+   "priceLakh": 200,
+   "underbidder": null,
+   "basePriceLakh": 200
+  },
+  {
+   "playerId": "matheesha-pathirana",
+   "team": "KKR",
+   "priceLakh": 1800,
+   "underbidder": "LSG",
+   "basePriceLakh": 200
+  },
+  {
+   "playerId": "anrich-nortje",
+   "team": "LSG",
+   "priceLakh": 200,
+   "underbidder": null,
+   "basePriceLakh": 200
+  },
+  {
+   "playerId": "ravi-bishnoi",
+   "team": "RR",
+   "priceLakh": 720,
+   "underbidder": "SRH",
+   "basePriceLakh": 200
+  },
+  {
+   "playerId": "akeal-hosein",
+   "team": "CSK",
+   "priceLakh": 200,
+   "underbidder": null,
+   "basePriceLakh": 200
+  },
+  {
+   "playerId": "auqib-nabi",
+   "team": "DC",
+   "priceLakh": 840,
+   "underbidder": "SRH",
+   "basePriceLakh": 30
+  },
+  {
+   "playerId": "prashant-veer",
+   "team": "CSK",
+   "priceLakh": 1420,
+   "underbidder": "SRH",
+   "basePriceLakh": 30
+  },
+  {
+   "playerId": "shivang-kumar",
+   "team": "SRH",
+   "priceLakh": 30,
+   "underbidder": null,
+   "basePriceLakh": 30
+  },
+  {
+   "playerId": "kartik-sharma",
+   "team": "CSK",
+   "priceLakh": 1420,
+   "underbidder": "SRH",
+   "basePriceLakh": 30
+  },
+  {
+   "playerId": "mukul-choudhary",
+   "team": "LSG",
+   "priceLakh": 260,
+   "underbidder": "RR",
+   "basePriceLakh": 30
+  },
+  {
+   "playerId": "tejasvi-singh",
+   "team": "KKR",
+   "priceLakh": 300,
+   "underbidder": "RR",
+   "basePriceLakh": 30
+  },
+  {
+   "playerId": "ashok-sharma",
+   "team": "GT",
+   "priceLakh": 90,
+   "underbidder": "KKR",
+   "basePriceLakh": 30
+  },
+  {
+   "playerId": "kartik-tyagi",
+   "team": "KKR",
+   "priceLakh": 30,
+   "underbidder": null,
+   "basePriceLakh": 30
+  },
+  {
+   "playerId": "naman-tiwari",
+   "team": "LSG",
+   "priceLakh": 100,
+   "underbidder": "RR",
+   "basePriceLakh": 30
+  },
+  {
+   "playerId": "sushant-mishra",
+   "team": "RR",
+   "priceLakh": 90,
+   "underbidder": "KKR",
+   "basePriceLakh": 30
+  },
+  {
+   "playerId": "yash-raj-punja",
+   "team": "RR",
+   "priceLakh": 30,
+   "underbidder": null,
+   "basePriceLakh": 30
+  },
+  {
+   "playerId": "prashant-solanki",
+   "team": "KKR",
+   "priceLakh": 30,
+   "underbidder": null,
+   "basePriceLakh": 30
+  },
+  {
+   "playerId": "vignesh-puthur",
+   "team": "RR",
+   "priceLakh": 30,
+   "underbidder": null,
+   "basePriceLakh": 30
+  },
+  {
+   "playerId": "pathum-nissanka",
+   "team": "DC",
+   "priceLakh": 400,
+   "underbidder": "KKR",
+   "basePriceLakh": 75
+  },
+  {
+   "playerId": "rahul-tripathi",
+   "team": "KKR",
+   "priceLakh": 75,
+   "underbidder": null,
+   "basePriceLakh": 75
+  },
+  {
+   "playerId": "jason-holder",
+   "team": "GT",
+   "priceLakh": 700,
+   "underbidder": "CSK",
+   "basePriceLakh": 200
+  },
+  {
+   "playerId": "matthew-short",
+   "team": "CSK",
+   "priceLakh": 150,
+   "underbidder": null,
+   "basePriceLakh": 150
+  },
+  {
+   "playerId": "tim-seifert",
+   "team": "KKR",
+   "priceLakh": 150,
+   "underbidder": null,
+   "basePriceLakh": 150
+  },
+  {
+   "playerId": "mustafizur-rahman",
+   "team": "KKR",
+   "priceLakh": 920,
+   "underbidder": "CSK",
+   "basePriceLakh": 200
+  },
+  {
+   "playerId": "danish-malewar",
+   "team": "MI",
+   "priceLakh": 30,
+   "underbidder": null,
+   "basePriceLakh": 30
+  },
+  {
+   "playerId": "akshat-raghuwanshi",
+   "team": "LSG",
+   "priceLakh": 220,
+   "underbidder": "SRH",
+   "basePriceLakh": 30
+  },
+  {
+   "playerId": "satvik-deswal",
+   "team": "RCB",
+   "priceLakh": 30,
+   "underbidder": null,
+   "basePriceLakh": 30
+  },
+  {
+   "playerId": "aman-khan",
+   "team": "CSK",
+   "priceLakh": 40,
+   "underbidder": "PBKS",
+   "basePriceLakh": 30
+  },
+  {
+   "playerId": "mangesh-yadav",
+   "team": "RCB",
+   "priceLakh": 520,
+   "underbidder": "SRH",
+   "basePriceLakh": 30
+  },
+  {
+   "playerId": "salil-arora",
+   "team": "SRH",
+   "priceLakh": 150,
+   "underbidder": "MI",
+   "basePriceLakh": 30
+  },
+  {
+   "playerId": "ravi-singh",
+   "team": "RR",
+   "priceLakh": 95,
+   "underbidder": "RCB",
+   "basePriceLakh": 30
+  },
+  {
+   "playerId": "sakib-hussain",
+   "team": "SRH",
+   "priceLakh": 30,
+   "underbidder": null,
+   "basePriceLakh": 30
+  },
+  {
+   "playerId": "mohammad-izhar",
+   "team": "MI",
+   "priceLakh": 30,
+   "underbidder": null,
+   "basePriceLakh": 30
+  },
+  {
+   "playerId": "onkar-tarmale",
+   "team": "SRH",
+   "priceLakh": 30,
+   "underbidder": null,
+   "basePriceLakh": 30
+  },
+  {
+   "playerId": "cooper-connolly",
+   "team": "PBKS",
+   "priceLakh": 300,
+   "underbidder": "KKR",
+   "basePriceLakh": 200
+  },
+  {
+   "playerId": "amit-kumar",
+   "team": "SRH",
+   "priceLakh": 30,
+   "underbidder": null,
+   "basePriceLakh": 30
+  },
+  {
+   "playerId": "atharva-ankolekar",
+   "team": "MI",
+   "priceLakh": 30,
+   "underbidder": null,
+   "basePriceLakh": 30
+  },
+  {
+   "playerId": "praful-hinge",
+   "team": "SRH",
+   "priceLakh": 30,
+   "underbidder": null,
+   "basePriceLakh": 30
+  },
+  {
+   "playerId": "krains-fuletra",
+   "team": "SRH",
+   "priceLakh": 30,
+   "underbidder": null,
+   "basePriceLakh": 30
+  },
+  {
+   "playerId": "sarthak-ranjan",
+   "team": "KKR",
+   "priceLakh": 30,
+   "underbidder": null,
+   "basePriceLakh": 30
+  },
+  {
+   "playerId": "daksh-kamra",
+   "team": "KKR",
+   "priceLakh": 30,
+   "underbidder": null,
+   "basePriceLakh": 30
+  },
+  {
+   "playerId": "sarfaraz-khan",
+   "team": "CSK",
+   "priceLakh": 75,
+   "underbidder": null,
+   "basePriceLakh": 75
+  },
+  {
+   "playerId": "liam-livingstone",
+   "team": "SRH",
+   "priceLakh": 1300,
+   "underbidder": "LSG",
+   "basePriceLakh": 200
+  },
+  {
+   "playerId": "rachin-ravindra",
+   "team": "KKR",
+   "priceLakh": 200,
+   "underbidder": null,
+   "basePriceLakh": 200
+  },
+  {
+   "playerId": "akash-deep",
+   "team": "KKR",
+   "priceLakh": 100,
+   "underbidder": null,
+   "basePriceLakh": 100
+  },
+  {
+   "playerId": "matt-henry",
+   "team": "CSK",
+   "priceLakh": 200,
+   "underbidder": null,
+   "basePriceLakh": 200
+  },
+  {
+   "playerId": "shivam-mavi",
+   "team": "SRH",
+   "priceLakh": 75,
+   "underbidder": null,
+   "basePriceLakh": 75
+  },
+  {
+   "playerId": "rahul-chahar",
+   "team": "CSK",
+   "priceLakh": 520,
+   "underbidder": "PBKS",
+   "basePriceLakh": 100
+  },
+  {
+   "playerId": "ben-dwarshuis",
+   "team": "PBKS",
+   "priceLakh": 440,
+   "underbidder": "GT",
+   "basePriceLakh": 100
+  },
+  {
+   "playerId": "jordan-cox",
+   "team": "RCB",
+   "priceLakh": 75,
+   "underbidder": null,
+   "basePriceLakh": 75
+  },
+  {
+   "playerId": "josh-inglis",
+   "team": "LSG",
+   "priceLakh": 860,
+   "underbidder": "SRH",
+   "basePriceLakh": 200
+  },
+  {
+   "playerId": "lungi-ngidi",
+   "team": "DC",
+   "priceLakh": 200,
+   "underbidder": null,
+   "basePriceLakh": 200
+  },
+  {
+   "playerId": "aman-rao",
+   "team": "RR",
+   "priceLakh": 30,
+   "underbidder": null,
+   "basePriceLakh": 30
+  },
+  {
+   "playerId": "mayank-rawat",
+   "team": "MI",
+   "priceLakh": 30,
+   "underbidder": null,
+   "basePriceLakh": 30
+  },
+  {
+   "playerId": "praveen-dubey",
+   "team": "PBKS",
+   "priceLakh": 30,
+   "underbidder": null,
+   "basePriceLakh": 30
+  },
+  {
+   "playerId": "sahil-parakh",
+   "team": "DC",
+   "priceLakh": 30,
+   "underbidder": null,
+   "basePriceLakh": 30
+  },
+  {
+   "playerId": "vishal-nishad",
+   "team": "PBKS",
+   "priceLakh": 30,
+   "underbidder": null,
+   "basePriceLakh": 30
+  },
+  {
+   "playerId": "brijesh-sharma",
+   "team": "RR",
+   "priceLakh": 30,
+   "underbidder": null,
+   "basePriceLakh": 30
+  },
+  {
+   "playerId": "jack-edwards",
+   "team": "SRH",
+   "priceLakh": 300,
+   "underbidder": "CSK",
+   "basePriceLakh": 50
+  },
+  {
+   "playerId": "prithvi-shaw",
+   "team": "DC",
+   "priceLakh": 75,
+   "underbidder": null,
+   "basePriceLakh": 75
+  },
+  {
+   "playerId": "zak-foulkes",
+   "team": "CSK",
+   "priceLakh": 75,
+   "underbidder": null,
+   "basePriceLakh": 75
+  },
+  {
+   "playerId": "tom-banton",
+   "team": "GT",
+   "priceLakh": 200,
+   "underbidder": null,
+   "basePriceLakh": 200
+  },
+  {
+   "playerId": "adam-milne",
+   "team": "RR",
+   "priceLakh": 240,
+   "underbidder": "DC",
+   "basePriceLakh": 200
+  },
+  {
+   "playerId": "kuldeep-sen",
+   "team": "RR",
+   "priceLakh": 75,
+   "underbidder": null,
+   "basePriceLakh": 75
+  },
+  {
+   "playerId": "vicky-ostwal",
+   "team": "RCB",
+   "priceLakh": 30,
+   "underbidder": null,
+   "basePriceLakh": 30
+  },
+  {
+   "playerId": "prithvi-raj-yarra",
+   "team": "GT",
+   "priceLakh": 30,
+   "underbidder": null,
+   "basePriceLakh": 30
+  },
+  {
+   "playerId": "luke-wood",
+   "team": "GT",
+   "priceLakh": 75,
+   "underbidder": null,
+   "basePriceLakh": 75
+  },
+  {
+   "playerId": "vihaan-malhotra",
+   "team": "RCB",
+   "priceLakh": 30,
+   "underbidder": null,
+   "basePriceLakh": 30
+  },
+  {
+   "playerId": "kanishk-chouhan",
+   "team": "RCB",
+   "priceLakh": 30,
+   "underbidder": null,
+   "basePriceLakh": 30
+  },
+  {
+   "playerId": "kyle-jamieson",
+   "team": "DC",
+   "priceLakh": 200,
+   "underbidder": null,
+   "basePriceLakh": 200
+  }
+ ],
+ "unsold": [
+  "jake-fraser-mcgurk",
+  "devon-conway",
+  "atharva-taide",
+  "anmolpreet-singh",
+  "abhinav-tejrana",
+  "abhinav-manohar",
+  "yash-dhull",
+  "arya-desai",
+  "sediqullah-atal",
+  "salman-nizar",
+  "dheeraj-kumar",
+  "chintal-gandhi",
+  "daniel-lategan",
+  "manan-vohra",
+  "swastik-chikara",
+  "gerald-coetzee",
+  "spencer-johnson",
+  "fazalhaq-farooqi",
+  "maheesh-theekshana",
+  "mujeeb-ur-rahman",
+  "raj-limbani",
+  "simarjeet-singh",
+  "akash-madhwal",
+  "wahidullah-zadran",
+  "shivam-shukla",
+  "karn-sharma",
+  "kartikeya-singh",
+  "chetan-sakariya",
+  "waqar-salamkheil",
+  "km-asif",
+  "murugan-ashwin",
+  "tejas-baroka",
+  "kc-cariappa",
+  "mohit-rathee",
+  "taskin-ahmed",
+  "richard-gleeson",
+  "alzarri-joseph",
+  "riley-meredith",
+  "jhye-richardson",
+  "irfan-umair",
+  "mayank-dagar",
+  "jikku-bright",
+  "izaz-sawariya",
+  "money-grewal",
+  "rs-ambrish",
+  "gus-atkinson",
+  "wiaan-mulder",
+  "deepak-hooda",
+  "vijay-shankar",
+  "rajvardhan-hangargekar",
+  "mahipal-lomror",
+  "eden-tom",
+  "tanush-kotian",
+  "kamlesh-nagarkoti",
+  "sanvir-singh",
+  "sean-abbott",
+  "michael-bracewell",
+  "daryl-mitchell",
+  "dasun-shanaka",
+  "dan-lawrence",
+  "tanay-thyagarajan",
+  "nathan-smith",
+  "karan-lal",
+  "utkarsh-singh",
+  "ayush-vartak",
+  "manisankar-murasingh",
+  "macneil-noronha",
+  "siddharth-yadav",
+  "ritik-tada",
+  "chama-milind",
+  "william-sutherland",
+  "ks-bharat",
+  "rahmanullah-gurbaz",
+  "jonny-bairstow",
+  "jamie-smith",
+  "ruchit-ahir",
+  "vansh-bedi",
+  "tushar-raheja",
+  "connor-esterhuizen"
+ ],
+ "notes": [
+  "Order of lots is approximate within each set (taken from set-by-set reporting); 213 shortlisted players were never called and are not included.",
+  "Underbidder = last rival franchise in the bidding war (Wisden). Intermediate bids were not published, so recreation replays opening bid → underbidder → winner.",
+  "Mustafizur Rahman (KKR, ₹9.2 Cr) was released on 3 Jan 2026 after the auction on BCCI instruction.",
+  "Overseas max-fee rule: Cameron Green (₹25.2 Cr) and Matheesha Pathirana (₹18 Cr) — purse deducted in full; Green receives ₹18 Cr, ₹7.2 Cr to BCCI player welfare."
+ ]
+}

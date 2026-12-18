@@ -1,0 +1,24 @@
+{
+  "name": "ipl-auction-arena",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "ingest": "tsx scripts/ingest-cricsheet.ts",
+    "dev:server": "npm -w apps/server run dev",
+    "dev:web": "npm -w apps/web run dev",
+    "test": "vitest run",
+    "typecheck": "tsc -p packages/shared && tsc -p apps/server --noEmit",
+    "demo": "tsx scripts/demo-room.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "tsx": "^4.19.0",
+    "vitest": "^3.0.0",
+    "@types/node": "^22.0.0"
+  },
+  "type": "module"
+}

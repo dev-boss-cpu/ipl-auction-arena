@@ -1,0 +1,329 @@
+Anshul Kamboj              -> A Kamboj             [details] last IPL team: Chennai Super Kings 2026-05-21  auction: retained CSK
+Gurjapneet Singh           -> Gurjapneet Singh     [exact] last IPL team: Chennai Super Kings 2026-05-21  auction: retained CSK
+Jamie Overton              -> J Overton            [surname+initial] last IPL team: Chennai Super Kings 2026-05-10  auction: retained CSK
+MS Dhoni                   -> MS Dhoni             [exact] last IPL team: Chennai Super Kings 2025-05-25  auction: retained CSK
+Mukesh Choudhary           -> Mukesh Choudhary     [exact] last IPL team: Chennai Super Kings 2026-05-21  auction: retained CSK
+Nathan Ellis               -> NT Ellis             [details] last IPL team: Chennai Super Kings 2025-03-23  auction: retained CSK
+Noor Ahmad                 -> Noor Ahmad           [exact] last IPL team: Chennai Super Kings 2026-05-21  auction: retained CSK
+Ramakrishna Ghosh          -> RS Ghosh             [surname+initial] last IPL team: Chennai Super Kings 2026-05-02  auction: retained CSK
+Sanju Samson               -> SV Samson            [details] last IPL team: Chennai Super Kings 2026-05-21  auction: retained CSK
+Ruturaj Gaikwad            -> RD Gaikwad           [details] last IPL team: Chennai Super Kings 2026-05-21  auction: retained CSK
+Shivam Dube                -> S Dube               [details] last IPL team: Chennai Super Kings 2026-05-21  auction: retained CSK
+Shreyas Gopal              -> S Gopal              [details] last IPL team: Mumbai Indians 2024-04-18  auction: retained CSK
+Khaleel Ahmed              -> KK Ahmed             [alias] last IPL team: Chennai Super Kings 2026-04-14  auction: retained CSK
+Ayush Mhatre               -> A Mhatre             [surname+initial] last IPL team: Chennai Super Kings 2026-04-18  auction: retained CSK
+Dewald Brevis              -> D Brevis             [details] last IPL team: Chennai Super Kings 2026-05-21  auction: retained CSK
+Urvil Patel                -> Urvil Patel          [exact] last IPL team: Chennai Super Kings 2026-05-21  auction: retained CSK
+Abishek Porel              -> Abishek Porel        [alias] last IPL team: Delhi Capitals 2026-05-24  auction: retained DC
+Ajay Mandal                -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: retained DC
+Ashutosh Sharma            -> Ashutosh Sharma      [exact] last IPL team: Delhi Capitals 2026-05-24  auction: retained DC
+Axar Patel                 -> AR Patel             [details] last IPL team: Delhi Capitals 2026-05-24  auction: retained DC
+Dushmantha Chameera        -> PVD Chameera         [details] last IPL team: Delhi Capitals 2026-04-27  auction: retained DC
+Karun Nair                 -> KK Nair              [surname+initial] last IPL team: Delhi Capitals 2026-05-05  auction: retained DC
+KL Rahul                   -> KL Rahul             [exact] last IPL team: Delhi Capitals 2026-05-24  auction: retained DC
+Kuldeep Yadav              -> Kuldeep Yadav        [exact] last IPL team: Delhi Capitals 2026-05-24  auction: retained DC
+Madhav Tiwari              -> M Tiwari             [alias] last IPL team: Delhi Capitals 2026-05-24  auction: retained DC
+Mitchell Starc             -> MA Starc             [details] last IPL team: Delhi Capitals 2026-05-24  auction: retained DC
+Mukesh Kumar               -> Mukesh Kumar         [exact] last IPL team: Delhi Capitals 2026-05-17  auction: retained DC
+Nitish Rana                -> N Rana               [details] last IPL team: Delhi Capitals 2026-05-08  auction: retained DC
+Sameer Rizvi               -> Sameer Rizvi         [exact] last IPL team: Delhi Capitals 2026-05-08  auction: retained DC
+T Natarajan                -> T Natarajan          [alias] last IPL team: Delhi Capitals 2026-05-05  auction: retained DC
+Tripurana Vijay            -> T Vijay              [surname+initial] last IPL team: Delhi Capitals 2026-05-17  auction: retained DC
+Tristan Stubbs             -> T Stubbs             [details] last IPL team: Delhi Capitals 2026-05-24  auction: retained DC
+Vipraj Nigam               -> V Nigam              [surname+initial] last IPL team: Delhi Capitals 2026-05-08  auction: retained DC
+Anuj Rawat                 -> Anuj Rawat           [exact] last IPL team: Royal Challengers Bengaluru 2024-04-15  auction: retained GT
+Glenn Phillips             -> GD Phillips          [details] last IPL team: Gujarat Titans 2026-04-20  auction: retained GT
+Gurnoor Brar               -> Gurnoor Brar         [alias] last IPL team: Punjab Kings 2023-04-28  auction: retained GT
+Ishant Sharma              -> I Sharma             [details] last IPL team: Gujarat Titans 2025-05-02  auction: retained GT
+Jayant Yadav               -> J Yadav              [details] last IPL team: Gujarat Titans 2023-04-22  auction: retained GT
+Jos Buttler                -> JC Buttler           [details] last IPL team: Gujarat Titans 2026-05-31  auction: retained GT
+Kagiso Rabada              -> K Rabada             [details] last IPL team: Gujarat Titans 2026-05-31  auction: retained GT
+Kumar Kushagra             -> Kumar Kushagra       [alias] last IPL team: Gujarat Titans 2026-04-04  auction: retained GT
+Manav Suthar               -> MJ Suthar            [details] last IPL team: Gujarat Titans 2026-05-03  auction: retained GT
+Mohammed Siraj             -> Mohammed Siraj       [exact] last IPL team: Gujarat Titans 2026-05-31  auction: retained GT
+Arshad Khan                -> Arshad Khan          [alias] last IPL team: Gujarat Titans 2026-05-31  auction: retained GT
+Nishant Sindhu             -> N Sindhu             [details] last IPL team: Gujarat Titans 2026-05-31  auction: retained GT
+Prasidh Krishna            -> M Prasidh Krishna    [details] last IPL team: Gujarat Titans 2026-05-31  auction: retained GT
+Sai Kishore                -> R Sai Kishore        [alias] last IPL team: Gujarat Titans 2026-05-29  auction: retained GT
+Rahul Tewatia              -> R Tewatia            [details] last IPL team: Gujarat Titans 2026-05-31  auction: retained GT
+Rashid Khan                -> Rashid Khan          [exact] last IPL team: Gujarat Titans 2026-05-31  auction: retained GT
+Sai Sudharsan              -> B Sai Sudharsan      [details] last IPL team: Gujarat Titans 2026-05-31  auction: retained GT
+Shahrukh Khan              -> M Shahrukh Khan      [alias] last IPL team: Gujarat Titans 2026-04-30  auction: retained GT
+Shubman Gill               -> Shubman Gill         [exact] last IPL team: Gujarat Titans 2026-05-31  auction: retained GT
+Washington Sundar          -> Washington Sundar    [exact] last IPL team: Gujarat Titans 2026-05-31  auction: retained GT
+Ajinkya Rahane             -> AM Rahane            [details] last IPL team: Kolkata Knight Riders 2026-05-24  auction: retained KKR
+Angkrish Raghuvanshi       -> A Raghuvanshi        [details] last IPL team: Kolkata Knight Riders 2026-05-20  auction: retained KKR
+Anukul Roy                 -> AS Roy               [details] last IPL team: Kolkata Knight Riders 2026-05-24  auction: retained KKR
+Harshit Rana               -> Harshit Rana         [exact] last IPL team: Kolkata Knight Riders 2025-05-25  auction: retained KKR
+Manish Pandey              -> MK Pandey            [details] last IPL team: Kolkata Knight Riders 2026-05-24  auction: retained KKR
+Ramandeep Singh            -> Ramandeep Singh      [exact] last IPL team: Kolkata Knight Riders 2026-04-26  auction: retained KKR
+Rinku Singh                -> RK Singh             [details] last IPL team: Kolkata Knight Riders 2026-05-24  auction: retained KKR
+Rovman Powell              -> R Powell             [details] last IPL team: Kolkata Knight Riders 2026-05-24  auction: retained KKR
+Sunil Narine               -> SP Narine            [details] last IPL team: Kolkata Knight Riders 2026-05-24  auction: retained KKR
+Umran Malik                -> Umran Malik          [exact] last IPL team: Sunrisers Hyderabad 2024-03-27  auction: retained KKR
+Vaibhav Arora              -> VG Arora             [details] last IPL team: Kolkata Knight Riders 2026-05-13  auction: retained KKR
+Varun Chakravarthy         -> CV Varun             [alias] last IPL team: Kolkata Knight Riders 2026-05-24  auction: retained KKR
+Abdul Samad                -> Abdul Samad          [exact] last IPL team: Lucknow Super Giants 2026-05-23  auction: retained LSG
+Aiden Markram              -> AK Markram           [details] last IPL team: Lucknow Super Giants 2026-05-15  auction: retained LSG
+Akash Singh                -> Akash Singh          [exact] last IPL team: Lucknow Super Giants 2026-05-19  auction: retained LSG
+Arjun Tendulkar            -> Arjun Tendulkar      [exact] last IPL team: Lucknow Super Giants 2026-05-23  auction: retained LSG
+Arshin Kulkarni            -> AA Kulkarni          [details] last IPL team: Lucknow Super Giants 2026-05-23  auction: retained LSG
+Avesh Khan                 -> Avesh Khan           [exact] last IPL team: Lucknow Super Giants 2026-05-10  auction: retained LSG
+Ayush Badoni               -> A Badoni             [details] last IPL team: Lucknow Super Giants 2026-05-23  auction: retained LSG
+Digvesh Rathi              -> DS Rathi             [surname+initial] last IPL team: Lucknow Super Giants 2026-05-23  auction: retained LSG
+Himmat Singh               -> Himmat Singh         [exact] last IPL team: Lucknow Super Giants 2026-05-10  auction: retained LSG
+Manimaran Siddharth        -> M Siddharth          [details] last IPL team: Lucknow Super Giants 2026-05-04  auction: retained LSG
+Matthew Breetzke           -> MP Breetzke          [surname+initial] last IPL team: Lucknow Super Giants 2025-05-27  auction: retained LSG
+Mayank Yadav               -> MP Yadav             [details] last IPL team: Lucknow Super Giants 2026-05-19  auction: retained LSG
+Mohammed Shami             -> Mohammed Shami       [alias] last IPL team: Lucknow Super Giants 2026-05-23  auction: retained LSG
+Mitchell Marsh             -> MR Marsh             [details] last IPL team: Lucknow Super Giants 2026-05-19  auction: retained LSG
+Mohsin Khan                -> Mohsin Khan          [exact] last IPL team: Lucknow Super Giants 2026-05-23  auction: retained LSG
+Nicholas Pooran            -> N Pooran             [details] last IPL team: Lucknow Super Giants 2026-05-23  auction: retained LSG
+Prince Yadav               -> Prince Yadav         [exact] last IPL team: Lucknow Super Giants 2026-05-23  auction: retained LSG
+Rishabh Pant               -> RR Pant              [details] last IPL team: Lucknow Super Giants 2026-05-23  auction: retained LSG
+Shahbaz Ahmed              -> Shahbaz Ahmed        [exact] last IPL team: Lucknow Super Giants 2026-05-19  auction: retained LSG
+Allah Ghazanfar            -> AM Ghazanfar         [surname+initial] last IPL team: Mumbai Indians 2026-05-24  auction: retained MI
+Ashwani Kumar              -> Ashwani Kumar        [exact] last IPL team: Mumbai Indians 2026-04-29  auction: retained MI
+Corbin Bosch               -> C Bosch              [surname+initial] last IPL team: Mumbai Indians 2026-05-24  auction: retained MI
+Deepak Chahar              -> DL Chahar            [details] last IPL team: Mumbai Indians 2026-05-24  auction: retained MI
+Hardik Pandya              -> HH Pandya            [details] last IPL team: Mumbai Indians 2026-05-24  auction: retained MI
+Jasprit Bumrah             -> JJ Bumrah            [details] last IPL team: Mumbai Indians 2026-05-20  auction: retained MI
+Mayank Markande            -> M Markande           [details] last IPL team: Mumbai Indians 2026-04-12  auction: retained MI
+Mitchell Santner           -> MJ Santner           [details] last IPL team: Mumbai Indians 2026-04-23  auction: retained MI
+Naman Dhir                 -> Naman Dhir           [exact] last IPL team: Mumbai Indians 2026-05-24  auction: retained MI
+Raghu Sharma               -> Raghu Sharma         [exact] last IPL team: Mumbai Indians 2026-05-24  auction: retained MI
+Raj Angad Bawa             -> RA Bawa              [surname+initial] last IPL team: Mumbai Indians 2026-05-14  auction: retained MI
+Robin Minz                 -> R Minz               [details] last IPL team: Mumbai Indians 2026-05-02  auction: retained MI
+Rohit Sharma               -> RG Sharma            [details] last IPL team: Mumbai Indians 2026-05-24  auction: retained MI
+Ryan Rickelton             -> RD Rickelton         [surname+initial] last IPL team: Mumbai Indians 2026-05-24  auction: retained MI
+Shardul Thakur             -> SN Thakur            [details] last IPL team: Mumbai Indians 2026-05-24  auction: retained MI
+Sherfane Rutherford        -> SE Rutherford        [details] last IPL team: Mumbai Indians 2026-05-14  auction: retained MI
+Suryakumar Yadav           -> SA Yadav             [details] last IPL team: Mumbai Indians 2026-05-24  auction: retained MI
+Tilak Varma                -> Tilak Varma          [exact] last IPL team: Mumbai Indians 2026-05-24  auction: retained MI
+Trent Boult                -> TA Boult             [details] last IPL team: Mumbai Indians 2026-05-02  auction: retained MI
+Will Jacks                 -> WG Jacks             [details] last IPL team: Mumbai Indians 2026-05-24  auction: retained MI
+Arshdeep Singh             -> Arshdeep Singh       [exact] last IPL team: Punjab Kings 2026-05-23  auction: retained PBKS
+Azmatullah Omarzai         -> Azmatullah Omarzai   [exact] last IPL team: Punjab Kings 2026-05-23  auction: retained PBKS
+Harnoor Pannu              -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: retained PBKS
+Harpreet Brar              -> Harpreet Brar        [exact] last IPL team: Punjab Kings 2026-05-17  auction: retained PBKS
+Lockie Ferguson            -> LH Ferguson          [details] last IPL team: Punjab Kings 2026-05-17  auction: retained PBKS
+Marco Jansen               -> M Jansen             [details] last IPL team: Punjab Kings 2026-05-23  auction: retained PBKS
+Marcus Stoinis             -> MP Stoinis           [details] last IPL team: Punjab Kings 2026-05-23  auction: retained PBKS
+Mitch Owen                 -> MJ Owen              [surname+initial] last IPL team: Punjab Kings 2025-05-18  auction: retained PBKS
+Musheer Khan               -> Musheer Khan         [exact] last IPL team: Punjab Kings 2025-05-29  auction: retained PBKS
+Nehal Wadhera              -> N Wadhera            [details] last IPL team: Punjab Kings 2026-05-03  auction: retained PBKS
+Prabhsimran Singh          -> P Simran Singh       [alias] last IPL team: Punjab Kings 2026-05-23  auction: retained PBKS
+Priyansh Arya              -> Priyansh Arya        [exact] last IPL team: Punjab Kings 2026-05-23  auction: retained PBKS
+Pyla Avinash               -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: retained PBKS
+Shashank Singh             -> Shashank Singh       [exact] last IPL team: Punjab Kings 2026-05-23  auction: retained PBKS
+Shreyas Iyer               -> SS Iyer              [details] last IPL team: Punjab Kings 2026-05-23  auction: retained PBKS
+Suryansh Shedge            -> Suryansh Shedge      [exact] last IPL team: Punjab Kings 2026-05-23  auction: retained PBKS
+Vishnu Vinod               -> Vishnu Vinod         [exact] last IPL team: Punjab Kings 2026-05-14  auction: retained PBKS
+Vijaykumar Vyshak          -> Vijaykumar Vyshak    [alias] last IPL team: Punjab Kings 2026-05-23  auction: retained PBKS
+Xavier Bartlett            -> XC Bartlett          [surname+initial] last IPL team: Punjab Kings 2026-05-14  auction: retained PBKS
+Yash Thakur                -> Yash Thakur          [exact] last IPL team: Punjab Kings 2026-05-11  auction: retained PBKS
+Yuzvendra Chahal           -> YS Chahal            [details] last IPL team: Punjab Kings 2026-05-23  auction: retained PBKS
+Dhruv Jurel                -> Dhruv Jurel          [exact] last IPL team: Rajasthan Royals 2026-05-29  auction: retained RR
+Donovan Ferreira           -> D Ferreira           [details] last IPL team: Rajasthan Royals 2026-05-29  auction: retained RR
+Jofra Archer               -> JC Archer            [surname+initial] last IPL team: Rajasthan Royals 2026-05-29  auction: retained RR
+Kwena Maphaka              -> KT Maphaka           [details] last IPL team: Rajasthan Royals 2025-05-20  auction: retained RR
+Lhuan-dre Pretorius        -> LG Pretorius         [surname+initial] last IPL team: Rajasthan Royals 2026-05-19  auction: retained RR
+Nandre Burger              -> N Burger             [details] last IPL team: Rajasthan Royals 2026-05-29  auction: retained RR
+Ravindra Jadeja            -> RA Jadeja            [details] last IPL team: Rajasthan Royals 2026-05-29  auction: retained RR
+Riyan Parag                -> R Parag              [details] last IPL team: Rajasthan Royals 2026-05-29  auction: retained RR
+Sam Curran                 -> SM Curran            [details] last IPL team: Chennai Super Kings 2025-05-03  auction: retained RR
+Sandeep Sharma             -> Sandeep Sharma       [exact] last IPL team: Rajasthan Royals 2026-05-19  auction: retained RR
+Shimron Hetmyer            -> SO Hetmyer           [details] last IPL team: Rajasthan Royals 2026-05-09  auction: retained RR
+Shubham Dubey              -> SB Dubey             [details] last IPL team: Rajasthan Royals 2026-05-24  auction: retained RR
+Tushar Deshpande           -> TU Deshpande         [details] last IPL team: Rajasthan Royals 2026-05-29  auction: retained RR
+Vaibhav Suryavanshi        -> V Suryavanshi        [surname+initial] last IPL team: Rajasthan Royals 2026-05-29  auction: retained RR
+Yashasvi Jaiswal           -> YBK Jaiswal          [details] last IPL team: Rajasthan Royals 2026-05-29  auction: retained RR
+Yudhvir Singh Charak       -> Yudhvir Singh        [alias] last IPL team: Rajasthan Royals 2025-05-20  auction: retained RR
+Abhinandan Singh           -> Abhinandan Singh     [exact] last IPL team: Royal Challengers Bengaluru 2026-04-10  auction: retained RCB
+Bhuvneshwar Kumar          -> B Kumar              [details] last IPL team: Royal Challengers Bengaluru 2026-05-31  auction: retained RCB
+Devdutt Padikkal           -> D Padikkal           [details] last IPL team: Royal Challengers Bengaluru 2026-05-31  auction: retained RCB
+Jacob Bethell              -> JG Bethell           [surname+initial] last IPL team: Royal Challengers Bengaluru 2026-05-17  auction: retained RCB
+Jitesh Sharma              -> JM Sharma            [details] last IPL team: Royal Challengers Bengaluru 2026-05-31  auction: retained RCB
+Josh Hazlewood             -> JR Hazlewood         [surname+initial] last IPL team: Royal Challengers Bengaluru 2026-05-31  auction: retained RCB
+Krunal Pandya              -> KH Pandya            [details] last IPL team: Royal Challengers Bengaluru 2026-05-31  auction: retained RCB
+Nuwan Thushara             -> N Thushara           [details] last IPL team: Royal Challengers Bengaluru 2025-05-27  auction: retained RCB
+Phil Salt                  -> PD Salt              [details] last IPL team: Royal Challengers Bengaluru 2026-04-18  auction: retained RCB
+Rajat Patidar              -> RM Patidar           [details] last IPL team: Royal Challengers Bengaluru 2026-05-31  auction: retained RCB
+Rasikh Salam               -> Rasikh Salam         [alias] last IPL team: Royal Challengers Bengaluru 2026-05-31  auction: retained RCB
+Romario Shepherd           -> R Shepherd           [details] last IPL team: Royal Challengers Bengaluru 2026-05-31  auction: retained RCB
+Suyash Sharma              -> Suyash Sharma        [exact] last IPL team: Royal Challengers Bengaluru 2026-05-22  auction: retained RCB
+Swapnil Singh              -> Swapnil Singh        [exact] last IPL team: Royal Challengers Bengaluru 2024-05-22  auction: retained RCB
+Tim David                  -> TH David             [details] last IPL team: Royal Challengers Bengaluru 2026-05-31  auction: retained RCB
+Virat Kohli                -> V Kohli              [details] last IPL team: Royal Challengers Bengaluru 2026-05-31  auction: retained RCB
+Yash Dayal                 -> Yash Dayal           [exact] last IPL team: Royal Challengers Bengaluru 2025-06-03  auction: retained RCB
+Abhishek Sharma            -> Abhishek Sharma      [exact] last IPL team: Sunrisers Hyderabad 2026-05-27  auction: retained SRH
+Aniket Verma               -> Aniket Verma         [exact] last IPL team: Sunrisers Hyderabad 2026-05-03  auction: retained SRH
+Brydon Carse               -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: retained SRH
+Eshan Malinga              -> E Malinga            [surname+initial] last IPL team: Sunrisers Hyderabad 2026-05-27  auction: retained SRH
+Harsh Dubey                -> Harsh Dubey          [exact] last IPL team: Sunrisers Hyderabad 2026-05-06  auction: retained SRH
+Harshal Patel              -> HV Patel             [details] last IPL team: Sunrisers Hyderabad 2026-05-22  auction: retained SRH
+Heinrich Klaasen           -> H Klaasen            [details] last IPL team: Sunrisers Hyderabad 2026-05-27  auction: retained SRH
+Ishan Kishan               -> Ishan Kishan         [exact] last IPL team: Sunrisers Hyderabad 2026-05-27  auction: retained SRH
+Jaydev Unadkat             -> JD Unadkat           [details] last IPL team: Sunrisers Hyderabad 2026-04-11  auction: retained SRH
+Kamindu Mendis             -> PHKD Mendis          [alias] last IPL team: Sunrisers Hyderabad 2025-05-19  auction: retained SRH
+Nitish Kumar Reddy         -> Nithish Kumar Reddy  [alias] last IPL team: Sunrisers Hyderabad 2026-05-27  auction: retained SRH
+Pat Cummins                -> PJ Cummins           [details] last IPL team: Sunrisers Hyderabad 2026-05-27  auction: retained SRH
+Smaran Ravichandran        -> R Smaran             [alias] last IPL team: Sunrisers Hyderabad 2026-05-27  auction: retained SRH
+Travis Head                -> TM Head              [details] last IPL team: Sunrisers Hyderabad 2026-05-27  auction: retained SRH
+Zeeshan Ansari             -> Zeeshan Ansari       [exact] last IPL team: Sunrisers Hyderabad 2025-05-19  auction: retained SRH
+David Miller               -> DA Miller            [details] last IPL team: Delhi Capitals 2026-05-24  auction: sold DC
+Cameron Green              -> C Green              [details] last IPL team: Kolkata Knight Riders 2026-05-24  auction: sold KKR
+Wanindu Hasaranga          -> PWH de Silva         [alias] last IPL team: Rajasthan Royals 2025-05-20  auction: sold LSG
+Venkatesh Iyer             -> VR Iyer              [details] last IPL team: Royal Challengers Bengaluru 2026-05-31  auction: sold RCB
+Quinton de Kock            -> Q de Kock            [details] last IPL team: Mumbai Indians 2026-04-23  auction: sold MI
+Ben Duckett                -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: sold DC
+Finn Allen                 -> FH Allen             [alias] last IPL team: Kolkata Knight Riders 2026-05-24  auction: sold KKR
+Jacob Duffy                -> JA Duffy             [surname+initial] last IPL team: Royal Challengers Bengaluru 2026-05-31  auction: sold RCB
+Matheesha Pathirana        -> M Pathirana          [details] last IPL team: Kolkata Knight Riders 2026-05-16  auction: sold KKR
+Anrich Nortje              -> A Nortje             [details] last IPL team: Lucknow Super Giants 2026-04-01  auction: sold LSG
+Ravi Bishnoi               -> Ravi Bishnoi         [exact] last IPL team: Rajasthan Royals 2026-05-01  auction: sold RR
+Akeal Hosein               -> AJ Hosein            [surname+initial] last IPL team: Chennai Super Kings 2026-05-18  auction: sold CSK
+Auqib Nabi                 -> Auqib Nabi           [exact] last IPL team: Delhi Capitals 2026-05-24  auction: sold DC
+Prashant Veer              -> PR Veer              [surname+initial] last IPL team: Chennai Super Kings 2026-05-18  auction: sold CSK
+Shivang Kumar              -> Shivang Kumar        [exact] last IPL team: Sunrisers Hyderabad 2026-05-27  auction: sold SRH
+Kartik Sharma              -> Kartik Sharma        [exact] last IPL team: Chennai Super Kings 2026-05-21  auction: sold CSK
+Mukul Choudhary            -> MD Choudhary         [alias] last IPL team: Lucknow Super Giants 2026-05-23  auction: sold LSG
+Tejasvi Singh              -> T Dahiya             [alias] last IPL team: Kolkata Knight Riders 2026-05-24  auction: sold KKR
+Ashok Sharma               -> Ashok Sharma         [exact] last IPL team: Gujarat Titans 2026-04-20  auction: sold GT
+Kartik Tyagi               -> Kartik Tyagi         [exact] last IPL team: Kolkata Knight Riders 2026-05-24  auction: sold KKR
+Naman Tiwari               -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: sold LSG
+Sushant Mishra             -> SS Mishra            [details] last IPL team: Rajasthan Royals 2026-05-27  auction: sold RR
+Yash Raj Punja             -> Yash Raj Punja       [exact] last IPL team: Rajasthan Royals 2026-05-29  auction: sold RR
+Prashant Solanki           -> PH Solanki           [details] last IPL team: Chennai Super Kings 2022-05-20  auction: sold KKR
+Vignesh Puthur             -> V Puthur             [surname+initial] last IPL team: Mumbai Indians 2025-04-23  auction: sold RR
+Pathum Nissanka            -> P Nissanka           [surname+initial] last IPL team: Delhi Capitals 2026-05-08  auction: sold DC
+Rahul Tripathi             -> RA Tripathi          [details] last IPL team: Chennai Super Kings 2025-04-14  auction: sold KKR
+Jason Holder               -> JO Holder            [surname+initial] last IPL team: Gujarat Titans 2026-05-31  auction: sold GT
+Matthew Short              -> MW Short             [surname+initial] last IPL team: Chennai Super Kings 2026-05-21  auction: sold CSK
+Tim Seifert                -> TL Seifert           [surname+initial] last IPL team: Kolkata Knight Riders 2026-04-26  auction: sold KKR
+Mustafizur Rahman          -> Mustafizur Rahman    [exact] last IPL team: Delhi Capitals 2025-05-24  auction: sold KKR
+Danish Malewar             -> DV Malewar           [surname+initial] last IPL team: Mumbai Indians 2026-04-23  auction: sold MI
+Akshat Raghuwanshi         -> Akshat Raghuwanshi   [exact] last IPL team: Lucknow Super Giants 2026-05-10  auction: sold LSG
+Satvik Deswal              -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: sold RCB
+Aman Khan                  -> Aman Hakim Khan      [alias] last IPL team: Delhi Capitals 2023-05-20  auction: sold CSK
+Mangesh Yadav              -> -                    [no IPL appearances in Cricsheet (common surname; add alias if needed)] last IPL team: -  auction: sold RCB
+Salil Arora                -> Salil Arora          [exact] last IPL team: Sunrisers Hyderabad 2026-05-27  auction: sold SRH
+Ravi Singh                 -> Ravi Singh           [exact] last IPL team: Rajasthan Royals 2026-05-17  auction: sold RR
+Sakib Hussain              -> Sakib Hussain        [exact] last IPL team: Sunrisers Hyderabad 2026-05-27  auction: sold SRH
+Mohammad Izhar             -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: sold MI
+Onkar Tarmale              -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: sold SRH
+Cooper Connolly            -> C Connolly           [surname+initial] last IPL team: Punjab Kings 2026-05-23  auction: sold PBKS
+Amit Kumar                 -> -                    [no IPL appearances in Cricsheet (common surname; add alias if needed)] last IPL team: -  auction: sold SRH
+Atharva Ankolekar          -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: sold MI
+Praful Hinge               -> PP Hinge             [surname+initial] last IPL team: Sunrisers Hyderabad 2026-05-27  auction: sold SRH
+Krains Fuletra             -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: sold SRH
+Sarthak Ranjan             -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: sold KKR
+Daksh Kamra                -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: sold KKR
+Sarfaraz Khan              -> SN Khan              [alias] last IPL team: Chennai Super Kings 2026-04-26  auction: sold CSK
+Liam Livingstone           -> LS Livingstone       [details] last IPL team: Sunrisers Hyderabad 2026-04-18  auction: sold SRH
+Rachin Ravindra            -> R Ravindra           [details] last IPL team: Chennai Super Kings 2025-04-20  auction: sold KKR
+Akash Deep                 -> Akash Deep           [exact] last IPL team: Lucknow Super Giants 2025-05-22  auction: sold KKR
+Matt Henry                 -> MJ Henry             [details] last IPL team: Chennai Super Kings 2026-04-05  auction: sold CSK
+Shivam Mavi                -> Shivam Mavi          [exact] last IPL team: Kolkata Knight Riders 2022-05-07  auction: sold SRH
+Rahul Chahar               -> RD Chahar            [details] last IPL team: Chennai Super Kings 2026-04-03  auction: sold CSK
+Ben Dwarshuis              -> BJ Dwarshuis         [surname+initial] last IPL team: Punjab Kings 2026-05-11  auction: sold PBKS
+Jordan Cox                 -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: sold RCB
+Josh Inglis                -> JP Inglis            [surname+initial] last IPL team: Lucknow Super Giants 2026-05-23  auction: sold LSG
+Lungi Ngidi                -> L Ngidi              [details] last IPL team: Delhi Capitals 2026-05-24  auction: sold DC
+Aman Rao                   -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: sold RR
+Mayank Rawat               -> Mayank Rawat         [exact] last IPL team: Mumbai Indians 2026-04-16  auction: sold MI
+Praveen Dubey              -> P Dubey              [details] last IPL team: Punjab Kings 2025-05-24  auction: sold PBKS
+Sahil Parakh               -> SU Parakh            [surname+initial] last IPL team: Delhi Capitals 2026-05-24  auction: sold DC
+Vishal Nishad              -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: sold PBKS
+Brijesh Sharma             -> Brijesh Sharma       [exact] last IPL team: Rajasthan Royals 2026-05-29  auction: sold RR
+Jack Edwards               -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: sold SRH
+Prithvi Shaw               -> PP Shaw              [details] last IPL team: Delhi Capitals 2024-04-29  auction: sold DC
+Zak Foulkes                -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: sold CSK
+Tom Banton                 -> T Banton             [surname+initial] last IPL team: Kolkata Knight Riders 2020-10-21  auction: sold GT
+Adam Milne                 -> AF Milne             [surname+initial] last IPL team: Rajasthan Royals 2026-05-17  auction: sold RR
+Kuldeep Sen                -> KR Sen               [details] last IPL team: Rajasthan Royals 2024-04-16  auction: sold RR
+Vicky Ostwal               -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: sold RCB
+Prithvi Raj Yarra          -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: sold GT
+Luke Wood                  -> L Wood               [details] last IPL team: Mumbai Indians 2024-04-27  auction: sold GT
+Vihaan Malhotra            -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: sold RCB
+Kanishk Chouhan            -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: sold RCB
+Kyle Jamieson              -> KA Jamieson          [surname+initial] last IPL team: Delhi Capitals 2026-05-01  auction: sold DC
+Jake Fraser-McGurk         -> J Fraser-McGurk      [details] last IPL team: Delhi Capitals 2025-04-16  auction: unsold 
+Devon Conway               -> DP Conway            [details] last IPL team: Chennai Super Kings 2025-05-25  auction: unsold 
+Atharva Taide              -> Atharva Taide        [exact] last IPL team: Sunrisers Hyderabad 2025-05-19  auction: unsold 
+Anmolpreet Singh           -> Anmolpreet Singh     [exact] last IPL team: Sunrisers Hyderabad 2024-05-02  auction: unsold 
+Abhinav Tejrana            -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: unsold 
+Abhinav Manohar            -> A Manohar            [details] last IPL team: Sunrisers Hyderabad 2025-05-25  auction: unsold 
+Yash Dhull                 -> YV Dhull             [details] last IPL team: Delhi Capitals 2023-05-20  auction: unsold 
+Arya Desai                 -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: unsold 
+Sediqullah Atal            -> Sediqullah Atal      [exact] last IPL team: Delhi Capitals 2025-05-24  auction: unsold 
+Salman Nizar               -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: unsold 
+Dheeraj Kumar              -> -                    [no IPL appearances in Cricsheet (common surname; add alias if needed)] last IPL team: -  auction: unsold 
+Chintal Gandhi             -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: unsold 
+Daniel Lategan             -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: unsold 
+Manan Vohra                -> M Vohra              [surname+initial] last IPL team: Lucknow Super Giants 2023-05-03  auction: unsold 
+Swastik Chikara            -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: unsold 
+Gerald Coetzee             -> G Coetzee            [details] last IPL team: Gujarat Titans 2025-05-30  auction: unsold 
+Spencer Johnson            -> SH Johnson           [details] last IPL team: Chennai Super Kings 2026-05-21  auction: unsold 
+Fazalhaq Farooqi           -> Fazalhaq Farooqi     [exact] last IPL team: Rajasthan Royals 2025-05-18  auction: unsold 
+Maheesh Theekshana         -> M Theekshana         [details] last IPL team: Rajasthan Royals 2025-05-04  auction: unsold 
+Mujeeb Ur Rahman           -> Mujeeb Ur Rahman     [exact] last IPL team: Mumbai Indians 2025-03-29  auction: unsold 
+Raj Limbani                -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: unsold 
+Simarjeet Singh            -> Simarjeet Singh      [exact] last IPL team: Sunrisers Hyderabad 2025-04-06  auction: unsold 
+Akash Madhwal              -> Akash Madhwal        [exact] last IPL team: Rajasthan Royals 2025-05-20  auction: unsold 
+Wahidullah Zadran          -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: unsold 
+Shivam Shukla              -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: unsold 
+Karn Sharma                -> KV Sharma            [details] last IPL team: Mumbai Indians 2025-05-21  auction: unsold 
+Kartikeya Singh            -> K Kartikeya          [alias] last IPL team: Rajasthan Royals 2025-05-01  auction: unsold 
+Chetan Sakariya            -> C Sakariya           [details] last IPL team: Kolkata Knight Riders 2025-04-26  auction: unsold 
+Waqar Salamkheil           -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: unsold 
+KM Asif                    -> KM Asif              [exact] last IPL team: Rajasthan Royals 2023-05-14  auction: unsold 
+Murugan Ashwin             -> M Ashwin             [surname+initial] last IPL team: Rajasthan Royals 2023-05-07  auction: unsold 
+Tejas Baroka               -> Tejas Baroka         [exact] last IPL team: Gujarat Lions 2017-04-09  auction: unsold 
+KC Cariappa                -> KC Cariappa          [exact] last IPL team: Kolkata Knight Riders 2019-04-21  auction: unsold 
+Mohit Rathee               -> Mohit Rathee         [exact] last IPL team: Punjab Kings 2023-04-09  auction: unsold 
+Taskin Ahmed               -> -                    [no IPL appearances in Cricsheet (common surname; add alias if needed)] last IPL team: -  auction: unsold 
+Richard Gleeson            -> RJ Gleeson           [details] last IPL team: Mumbai Indians 2025-05-30  auction: unsold 
+Alzarri Joseph             -> AS Joseph            [details] last IPL team: Royal Challengers Bengaluru 2024-03-29  auction: unsold 
+Riley Meredith             -> RP Meredith          [surname+initial] last IPL team: Mumbai Indians 2023-04-30  auction: unsold 
+Jhye Richardson            -> JA Richardson        [details] last IPL team: Delhi Capitals 2024-04-07  auction: unsold 
+Irfan Umair                -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: unsold 
+Mayank Dagar               -> Mayank Dagar         [exact] last IPL team: Royal Challengers Bengaluru 2024-04-06  auction: unsold 
+Jikku Bright               -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: unsold 
+Izaz Sawariya              -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: unsold 
+Money Grewal               -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: unsold 
+RS Ambrish                 -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: unsold 
+Gus Atkinson               -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: unsold 
+Wiaan Mulder               -> PWA Mulder           [alias] last IPL team: Sunrisers Hyderabad 2025-03-30  auction: unsold 
+Deepak Hooda               -> DJ Hooda             [details] last IPL team: Chennai Super Kings 2025-05-25  auction: unsold 
+Vijay Shankar              -> V Shankar            [details] last IPL team: Chennai Super Kings 2025-04-20  auction: unsold 
+Rajvardhan Hangargekar     -> RS Hangargekar       [details] last IPL team: Chennai Super Kings 2023-04-03  auction: unsold 
+Mahipal Lomror             -> MK Lomror            [details] last IPL team: Royal Challengers Bengaluru 2024-05-22  auction: unsold 
+Eden Tom                   -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: unsold 
+Tanush Kotian              -> Tanush Kotian        [exact] last IPL team: Rajasthan Royals 2024-04-13  auction: unsold 
+Kamlesh Nagarkoti          -> KL Nagarkoti         [surname+initial] last IPL team: Delhi Capitals 2022-03-27  auction: unsold 
+Sanvir Singh               -> Sanvir Singh         [exact] last IPL team: Sunrisers Hyderabad 2024-05-21  auction: unsold 
+Sean Abbott                -> SA Abbott            [surname+initial] last IPL team: Sunrisers Hyderabad 2022-05-05  auction: unsold 
+Michael Bracewell          -> MG Bracewell         [surname+initial] last IPL team: Royal Challengers Bangalore 2023-05-21  auction: unsold 
+Daryl Mitchell             -> DJ Mitchell          [details] last IPL team: Chennai Super Kings 2024-05-18  auction: unsold 
+Dasun Shanaka              -> MD Shanaka           [alias] last IPL team: Rajasthan Royals 2026-05-29  auction: unsold 
+Dan Lawrence               -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: unsold 
+Tanay Thyagarajan          -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: unsold 
+Nathan Smith               -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: unsold 
+Karan Lal                  -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: unsold 
+Utkarsh Singh              -> -                    [no IPL appearances in Cricsheet (common surname; add alias if needed)] last IPL team: -  auction: unsold 
+Ayush Vartak               -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: unsold 
+Manisankar Murasingh       -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: unsold 
+Macneil Noronha            -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: unsold 
+Siddharth Yadav            -> -                    [no IPL appearances in Cricsheet (common surname; add alias if needed)] last IPL team: -  auction: unsold 
+Ritik Tada                 -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: unsold 
+Chama Milind               -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: unsold 
+William Sutherland         -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: unsold 
+KS Bharat                  -> KS Bharat            [exact] last IPL team: Delhi Capitals 2022-05-11  auction: unsold 
+Rahmanullah Gurbaz         -> Rahmanullah Gurbaz   [exact] last IPL team: Kolkata Knight Riders 2025-05-07  auction: unsold 
+Jonny Bairstow             -> JM Bairstow          [details] last IPL team: Mumbai Indians 2025-06-01  auction: unsold 
+Jamie Smith                -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: unsold 
+Ruchit Ahir                -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: unsold 
+Vansh Bedi                 -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: unsold 
+Tushar Raheja              -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: unsold 
+Connor Esterhuizen         -> -                    [no IPL appearances in Cricsheet] last IPL team: -  auction: unsold 

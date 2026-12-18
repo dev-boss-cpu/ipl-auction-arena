@@ -1,0 +1,31 @@
+{
+  "name": "@arena/web",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build && node -e \"const fs=require('fs');fs.cpSync('.next/static','.next/standalone/apps/web/.next/static',{recursive:true});fs.cpSync('public','.next/standalone/apps/web/public',{recursive:true});fs.writeFileSync('.next/standalone/apps/web/package.json','{\\\"type\\\":\\\"commonjs\\\"}')\"",
+    "start": "node .next/standalone/apps/web/server.js",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@arena/shared": "*",
+    "@fontsource/barlow-condensed": "^5.1.0",
+    "@fontsource/inter": "^5.1.0",
+    "framer-motion": "^11.15.0",
+    "idb-keyval": "^6.2.1",
+    "next": "15.1.6",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "recharts": "^2.15.0",
+    "socket.io-client": "^4.8.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.7.0"
+  }
+}

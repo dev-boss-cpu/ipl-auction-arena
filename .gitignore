@@ -1,0 +1,6 @@
+node_modules
+.next
+.arena-data
+data/raw/cricsheet
+*.log
+.env
